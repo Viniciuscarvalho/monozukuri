@@ -163,3 +163,8 @@ This file records the results of weekly canary benchmark runs. Each row represen
   "data": 100,
   "frontend": 100
 }
+2026-12-06 | run-20261206-065301 | 67 | 48546 | 100 | {
+  "backend": 100,
+  "data": 100,
+  "frontend": 0
+}
